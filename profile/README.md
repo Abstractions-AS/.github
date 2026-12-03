@@ -21,6 +21,12 @@ Extensions for Visual Studio, and the packages that do the same on a build serve
 
 - [Abstractions Sass Compiler](https://github.com/Abstractions-AS/sass-compiler): Compile Sass and SCSS to CSS in Visual Studio and on your build server, without Node.js.
 
+## Agent skills
+
+Skills for Claude Code, GitHub Copilot and other agents, which the packages copy into a repository.
+
+- [Abstractions AgentSkills Targets](https://github.com/Abstractions-AS/agent-skills-targets): The build step that copies the agent skills of a project's packages into its repository, for Claude Code, GitHub Copilot and other agents.
+
 ## Other packages
 
 Small packages that other products use, and that can be used on their own.
