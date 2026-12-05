@@ -40,3 +40,4 @@ Small packages that other products use, and that can be used on their own.
 
 - [Cross-platform LibSass](https://github.com/Abstractions-AS/sass-compiler/tree/main/docs/cross-platform-libsass): LibSassHost with LibSass for Windows and Linux, side by side, as the Abstractions Sass Compiler uses it.
 - [Cross-platform ChakraCore](https://github.com/Abstractions-AS/sass-compiler/tree/main/docs/cross-platform-chakracore): DartSassHost with the ChakraCore engine for Windows, Linux and macOS, as the Abstractions Sass Compiler uses it.
+- [Abstractions Build](https://docs.abstractions.no/build): Build packages for .NET projects, as an npm bundle built once per build and packed with what it wrote, with its npm setup checked as you type.
