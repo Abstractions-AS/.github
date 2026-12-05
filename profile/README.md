@@ -31,6 +31,7 @@ Libraries that applications adopt on their own.
 
 Skills for Claude Code, GitHub Copilot and other agents, which the packages copy into a repository.
 
+- [Abstractions Conventions](https://github.com/Abstractions-AS/conventions): The conventions of the Abstractions repositories, as agent skills: layout, code style, tests, documentation, packages and releases.
 - [Abstractions AgentSkills Targets](https://github.com/Abstractions-AS/agent-skills-targets): The build step that copies the agent skills of a project's packages into its repository, for Claude Code, GitHub Copilot and other agents.
 
 ## Other packages
