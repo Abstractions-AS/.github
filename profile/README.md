@@ -21,6 +21,12 @@ Extensions for Visual Studio, and the packages that do the same on a build serve
 
 - [Abstractions Sass Compiler](https://github.com/Abstractions-AS/sass-compiler): Compile Sass and SCSS to CSS in Visual Studio and on your build server, without Node.js.
 
+## Libraries
+
+Libraries that applications adopt on their own.
+
+- [Documentation System](https://docs.abstractions.no/documentation): Write the documentation of your product once, in Markdown in its repository, and have it shown with live examples on a documentation site.
+
 ## Agent skills
 
 Skills for Claude Code, GitHub Copilot and other agents, which the packages copy into a repository.
