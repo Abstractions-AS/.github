@@ -27,6 +27,12 @@ Libraries that applications adopt on their own.
 
 - [Documentation System](https://docs.abstractions.no/documentation): Write the documentation of your product once, in Markdown in its repository, and have it shown with live examples on a documentation site.
 
+## Integrations
+
+Connections to the services and systems that applications work with.
+
+- [Domeneshop](https://github.com/Abstractions-AS/integrations-domeneshop): Clients for the API of Domeneshop, the Norwegian registrar and DNS host: domains, DNS records and dynamic DNS, with a .NET tool for the command line.
+
 ## Agent skills
 
 Skills for Claude Code, GitHub Copilot and other agents, which the packages copy into a repository.
