@@ -25,7 +25,7 @@ Extensions for Visual Studio, and the packages that do the same on a build serve
 
 Libraries that applications adopt on their own.
 
-- [Documentation System](https://docs.abstractions.no/documentation): Write the documentation of your product once, in Markdown in its repository, and have it shown with live examples on a documentation site.
+- [Documentation System](https://github.com/Abstractions-AS/documentation-system): Write the documentation of your product once, in Markdown in its repository, and have it shown with live examples on a documentation site.
 
 ## Integrations
 
