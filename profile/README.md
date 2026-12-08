@@ -32,6 +32,7 @@ Libraries that applications adopt on their own.
 Connections to the services and systems that applications work with.
 
 - [Domeneshop](https://github.com/Abstractions-AS/integrations-domeneshop): Clients for the API of Domeneshop, the Norwegian registrar and DNS host: domains, DNS records and dynamic DNS, with a .NET tool for the command line.
+- [Vehicle data](https://github.com/Abstractions-AS/integrations-svv-vehicledata): Look up vehicles registered in Norway in the vehicle register of Statens vegvesen, by license plate or chassis number, from .NET.
 
 ## Agent skills
 
