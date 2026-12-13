@@ -20,6 +20,7 @@ release, and its changelog.
 Components for Blazor Server and Blazor WebAssembly, with live examples to try.
 
 - [Form protection](https://github.com/Abstractions-AS/form-protection): Protects a Blazor form from spam tools, in every render mode, a static form included - a ticket, honeypot fields, a minimum time to fill it in, and the challenge of a provider, the bundled proof of work or a service as Turnstile, hCaptcha, Friendly Captcha or reCAPTCHA v3.
+- [SVG components](https://github.com/Abstractions-AS/svg-components): An SVG of the site's static assets in a Blazor page, inlined or as an object, in every render mode - inlined, it is part of the page, reachable from its styles and scripts.
 
 ## Visual Studio extensions
 
