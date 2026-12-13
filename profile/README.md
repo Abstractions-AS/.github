@@ -15,6 +15,12 @@ Below are some of the tools and libraries that we have decided to share. **Their
 started, guides and references, listed by group and by tag. Each repository below holds the documentation of a product as it is published with each
 release, and its changelog.
 
+## Blazor components
+
+Components for Blazor Server and Blazor WebAssembly, with live examples to try.
+
+- [Form protection](https://github.com/Abstractions-AS/form-protection): Protects a Blazor form from spam tools, in every render mode, a static form included - a ticket, honeypot fields, a minimum time to fill it in, and the challenge of a provider, the bundled proof of work or a service as Turnstile, hCaptcha, Friendly Captcha or reCAPTCHA v3.
+
 ## Visual Studio extensions
 
 Extensions for Visual Studio, and the packages that do the same on a build server.
